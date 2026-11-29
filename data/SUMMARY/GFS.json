@@ -3096,6 +3096,38 @@
             "stockBasedCompensation": "490000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None"
+        },
+        {
+            "fiscalDateEnding": "2026-09-30",
+            "reportedCurrency": "USD",
+            "operatingCashflow": "341000000",
+            "paymentsForOperatingActivities": "None",
+            "proceedsFromOperatingActivities": "None",
+            "changeInOperatingLiabilities": "None",
+            "changeInOperatingAssets": "None",
+            "depreciationDepletionAndAmortization": "335000000",
+            "capitalExpenditures": "301000000",
+            "changeInReceivables": "None",
+            "changeInInventory": "42000000",
+            "profitLoss": "None",
+            "cashflowFromInvestment": "-255000000",
+            "cashflowFromFinancing": "-178000000",
+            "proceedsFromRepaymentsOfShortTermDebt": "None",
+            "paymentsForRepurchaseOfCommonStock": "None",
+            "paymentsForRepurchaseOfEquity": "None",
+            "paymentsForRepurchaseOfPreferredStock": "None",
+            "dividendPayout": "None",
+            "dividendPayoutCommonStock": "None",
+            "dividendPayoutPreferredStock": "None",
+            "proceedsFromIssuanceOfCommonStock": "None",
+            "proceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet": "None",
+            "proceedsFromIssuanceOfPreferredStock": "None",
+            "proceedsFromRepurchaseOfEquity": "-91000000",
+            "proceedsFromSaleOfTreasuryStock": "None",
+            "stockBasedCompensation": "61000000",
+            "changeInCashAndCashEquivalents": "None",
+            "changeInExchangeRate": "None",
+            "netIncome": "-270000000"
         }
     ]
 }
